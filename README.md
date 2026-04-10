@@ -1,7 +1,5 @@
 # 🍵 TryMatcha | Premium Japanese Tea
 
-![TryMatcha Banner](https://images.unsplash.com/photo-1515823662972-da6a2e4d3002?auto=format&fit=crop&q=80&w=1200)
-
 **TryMatcha** adalah aplikasi web modern yang dirancang untuk memberikan pengalaman berbelanja teh matcha premium asal Jepang secara online. Dengan desain yang elegan, transisi yang halus, dan sistem keranjang belanja yang intuitif, TryMatcha menghadirkan nuansa ketenangan "Farm to Cup" langsung ke layar Anda.
 
 ---
